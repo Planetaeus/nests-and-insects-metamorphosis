@@ -1578,26 +1578,36 @@ Before an Ant becomes a Queen, she is a Princess. She is smaller than she will b
 
 Male ants are called Drones, and they have but one purpose in life: mate. When he is mature, he will fly out in droves to find a Princess who will accept him as one of her mates. In "Real Life", the Nuptual Flight results in the gruesome death of the Drones. In Nests & Insect: Metamorphosis, the ceremony is somewhat less morbid. Instead, a Princess will choose one or more Drones to be her Courtesans, attending her until their last breath. Which comes quickly, as their main purpose is served, and the Workers will refuse to feed them. Drones are unspecialized outside of flight and mating capabilities. In Nests & Insects Metamorphosis, this means that a Drone of any Ant Species will use the same Stat Block.
 
-/h3 Carpenter Ants
+Ant Drone Stat Block
+/cols Core;SPE 4;STR 1;KEN 2;PAS 3;Max Wounds 3|Common;Perception 4;Signaling  3;;;|Special;Flight   3;Swarming 3;;;|Attacks;Rout;Slicer;Swarming Call;;
 
+/h3 Carpenter Ants
 
 
 /h4 Carpenter Worker
 
-
+Carpenter Ant Worker Stat Block
+/cols Core;SPE 3;STR 3;KEN 4;PAS 1;Max Wounds 3|Common;Construction 7;Perception 3;Signaling 3;;|Special;Swarming 4;;;;|Attacks;Plannéd Strike;Rout;Slicer;Swarming Call;
 
 /h4 Carpenter Soldier
 
+Carpenter Ant Soldier Stat Block
+/cols Core;SPE 4;STR 5;KEN 4;PAS 1;Max Wounds 5|Common;Construction 7;Perception 4;Signaling 4;;|Special;Swarming 5;;;;|Attacks;Autothysis;Mandible Crush;Plannéd Strike;Rout;
 
+/h4 Carpenter Princess
 
 Carpenter Ant Princess Stat Block
+/cols Core;SPE 6;STR 6;KEN 5;PAS 3;Max Wounds 5|Common;Construction 7;Leadership 3;Perception 4;Signaling 6;|Special;Flight 5;Swarming 5;;;|Attacks;Gust;Hit and Run;Mandible Crush;Overwhelm;
 
 /h4 Carpenter Queen
 
+Carpenter Ant Queen Stat Block
+/cols Core;SPE 3;STR 7;KEN 7;PAS 5;Max Wounds 6|Common;Construction 9;Leadership 7;Perception 3;Signaling 7;;|Special;Flight 1;Swarming 8;;;|Attacks;Assuréd Strike;Autothysis;Overwhelm;Rout;
 
 /h4 Carpenter Empress
 
-
+Carpenter Ant Empress Stat Block
+/cols Core;SPE 3;STR 7;KEN 10;PAS 7;Max Wounds 7|Common;Construction 9;Leadership 7;Perception 4;Signaling 10;;|Special;Flight 3;Swarming 10;;;|Attacks;Assuréd Strike;Autothysis;Overwhelm;Rout;
 
 /h3 Fire Ants
 
