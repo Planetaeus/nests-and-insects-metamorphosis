@@ -1572,7 +1572,7 @@ Many Ant Species have a second Caste, referred to as Majors, or Soldiers. These 
 
 Of course, where would any Ant Colony be without a Queen at its heart. A Queen lays eggs for the entire Colony, laying both fertilized and unfertilized eggs. Because of the sheer quantity of eggs she must lay, the Queen is the largest Ant in the Colony. In Nests & Insects, she is also the most dangerous. Though she is large, slow, and an easy target, her pheromones command a frenzy of Ants who will lay down their lives in her defense.
 
-Before an Ant becomes a Queen, she is a Princess. She is smaller than she will be, and with larger stronger wings. When she is mature, she will undertake the Nuptual Flight. There she will choose Male Drones to mate with and invite into her Entourage as Courtesans* (See Section "Ant Drone"). A freshly mated Princess quickly finds a place to Nest and Found a Colony. There her wings wither and she begins laying Eggs that will become Drones, Workers, Soldiers, and yes, new Princesses to continue the cycle.
+Before an Ant becomes a Queen, she is a Princess. She is smaller than she will be, but with larger, stronger wings. When she is mature, she will undertake the Nuptual Flight. There she will choose Male Drones to mate with and invite into her Entourage as Courtesans* (See Section "Ant Drone"). A freshly mated Princess quickly finds a place to Nest and Found a Colony. There her wings wither and she begins laying Eggs that will become Drones, Workers, Soldiers, and yes, new Princesses to continue the cycle.
 
 /h3 Ant Drone
 
