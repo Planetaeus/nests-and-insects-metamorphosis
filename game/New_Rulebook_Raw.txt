@@ -1590,8 +1590,9 @@ Male ants are called Drones, and they have but one purpose in life: mate. When h
 
 
 
-/h4 Carpenter Queen
+Carpenter Ant Princess Stat Block
 
+/h4 Carpenter Queen
 
 
 /h4 Carpenter Empress
@@ -1607,6 +1608,10 @@ Male ants are called Drones, and they have but one purpose in life: mate. When h
 
 
 /h4 Fire Ant Soldier
+
+
+
+/h4 Fire Ant Princess
 
 
 
@@ -1630,7 +1635,7 @@ Male ants are called Drones, and they have but one purpose in life: mate. When h
 
 
 
-/h4 Winter Ant Drone
+/h4 Winter Ant Princess
 
 
 
