@@ -1780,55 +1780,64 @@ Queen Thundara, Stormshore Queen Stat Block
 
 
 
-/h4 Firefly Grub
+/h4 Firefly Initiate
 
-
+Firefly Initiate Stat Block
+/cols Core;SPE 3;STR 1;KEN 2;PAS 4;Max Wounds 3|Common;Healing 3;Leadership 3;Perception 2;Signaling 4;|Special;Carapace 3;Flight 3;;;|Advanced;Light 3;;;;|Attacks;Armored Charge;Flythrough;Fury;Point-Blank Flare;
 
 /h4 Firefly Adept
 
-
+Firefly Adept Stat Block
+/cols Core;SPE 5;STR 2;KEN 3;PAS 7;Max Wounds 5|Common;Healing 3;Leadership 5;Perception 2;Signaling 7;|Special;Carapace 3;Flight 5;;;|Advanced;Light 6;;;;|Attacks;Armored Charge;Bright Beam;Flythrough;Fury;
 
 /h4 Firefly Titan
 
-
+Firefly Titan Stat Block
+/cols Core;SPE 7;STR 3;KEN 4;PAS 10;Max Wounds 8|Common;Healing 3;Leadership 7;Perception 3;Signaling 10;|Special;Carapace 3;Flight 7;;;|Advanced;Light 10;;;;|Attacks;Bolster;Bright Beam;Flythrough;Fury;
 
 /h3 Hercules Beetles
 
 
 
-/h4 Hercules Grub
+/h4 Hercules Initiate
 
-
+Hercules Initiate Stat Block
+/cols Core;SPE 3;STR 4;KEN 2;PAS 1;Max Wounds 5|Common;Construction 4;Healing 3;Signaling 3;;|Special;Carapace 3;Flight 3;;;|Attacks;Armored Charge;Ground Slam;Hit and Run;Rhinoceros Gore;
 
 /h4 Hercules Adept
 
-
+Hercules Adept Stat Block
+/cols Core;SPE 5;STR 7;KEN 3;PAS 2;Max Wounds 7|Common;Construction 4;Healing 3;Signaling 3;;|Special;Carapace 6;Flight 5;;;|Attacks;Armored Charge;Ground Slam;Hercules Toss;Hit and Run;
 
 /h4 Hercules Titan
 
-
+Hercules Titan Stat Block
+/cols Core;SPE 7;STR 10;KEN 4;PAS 3;Max Wounds 10|Common;Construction 4;Healing 3;Signaling 3;;|Special;Carapace 9;Flight 7;;;|Attacks;Armored Charge;Ground Slam;Hercules Toss;Hit and Run;
 
 /h3 Ladybugs
 
 
 
-/h4 Ladybug Grub
+/h4 Ladybug Initiate
 
-
+Ladybug Initiate Stat Block
+/cols Core;SPE 4;STR 3;KEN 1;PAS 2;Max Wounds 4|Common;Foraging 2;Perception 3;Signaling 3;Sneaking 4;|Special;Carapace 3;Flight 3;;;|Attacks;Armor Bash;Flythrough;Hit and Run;Mandible Crush;
 
 /h4 Ladybug Adept
 
-
+Ladybug Adept Stat Block
+/cols Core;SPE 7;STR 5;KEN 1;PAS 4;Max Wounds 6|Common;Foraging 3;Perception 5;Signaling 4;Sneaking 5;|Special;Carapace 4;Flight 6;;;|Attacks;Armored Charge;Flythrough;Supreme Speed;Mandible Crush;
 
 /h4 Ladybug Titan
 
-
+Ladybug Titan Stat Block
+/cols Core;SPE 10;STR 7;KEN 1;PAS 4;Max Wounds 8|Common;Foraging 4;Perception 7;Signaling 6;Sneaking 7;|Special;Carapace 8;Flight 10;;;|Attacks;Armored Charge;Flythrough;Hercules Toss;Supreme Speed;
 
 /h3 Scarabs
 
 
 
-/h3 Scarab Grub
+/h3 Scarab Initiate
 
 
 
@@ -1844,33 +1853,39 @@ Queen Thundara, Stormshore Queen Stat Block
 
 
 
-/h4 Stag Grub
+/h4 Stag Initiate
 
-
+Stag Initiate Stat Block
+/cols Core;SPE 2;STR 4;KEN 3;PAS 1;Max Wounds 5|Common;Construction 4;Healing 3;Sneaking 3;;|Special;Carapace 3;Flight 3;;;|Advanced;Chill 1;;;;|Attacks;Armor Bash;Chilling Blast;Plannéd Strike;Mandible Crush;
 
 /h4 Stag Beetle
 
-
+Stag Adept Stat Block
+/cols Core;SPE 4;STR 6;KEN 5;PAS 3;Max Wounds 7|Common;Construction 4;Healing 3;Sneaking 3;;|Special;Carapace 3;Flight 3;;;|Advanced;Chill 3;;;;|Attacks;Armor Bash;Chilling Blast;Plannéd Strike;Mandible Crush;
 
 /h4 Stag Titan
 
-
+Stag Adept Stat Block
+/cols Core;SPE 4;STR 8;KEN 7;PAS 3;Max Wounds 8|Common;Construction 4;Healing 3;Sneaking 3;;|Special;Carapace 7;Flight 7;;;|Advanced;Chill 3;;;;|Attacks;Armor Bash;Assuréd Strike;Chilling Blast;Mandible Crush;
 
 /h3 Titan Beetles
 
 
 
-/h4 Titan Grub
+/h4 Titan Initiate
 
-
+Titan Initiate Stat Block
+/cols Core;SPE 4;STR 4;KEN 4;PAS 1;Max Wounds 5|Common;Construction 4;Healing 3;Sneaking 3;;|Special;Carapace 3;Flight 3;;;|Attacks;Armored Charge;Ground Slam;Hit and Run;Plannéd Strike;
 
 /h4 Titan Adept
 
-
+Titan Adept Stat Block
+/cols Core;SPE 7;STR 7;KEN 7;PAS 3;Max Wounds 7|Common;Construction 7;Healing 5;Sneaking 5;;;|Special;Carapace 6;Flight 6;;;|Attacks;Armored Charge;Ground Slam;Slicer;Plannéd Strike;
 
 /h4 Titan of Titans
 
-
+Titan of Titans Stat Block
+/cols Core;SPE 10;STR 10;KEN 10;PAS 5;Max Wounds 10|Common;Construction 10;Healing 5;Sneaking 5;;|Special;Carapace 10;Flight 10;;;|Attacks;Assuréd Strike;Ground Slam;Rhinoceros Gore;Supreme Speed;
 
 /h2 Scorpions
 
