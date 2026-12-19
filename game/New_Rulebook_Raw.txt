@@ -1602,12 +1602,12 @@ Carpenter Ant Princess Stat Block
 /h4 Carpenter Ant Queen
 
 Carpenter Ant Queen Stat Block
-/cols Core;SPE 3;STR 7;KEN 7;PAS 5;Max Wounds 6|Common;Construction 9;Leadership 7;Perception 3;Signaling 7;;|Special;Flight 1;Swarming 8;;;|Attacks;Assuréd Strike;Autothysis;Overwhelm;Rout;
+/cols Core;SPE 3;STR 7;KEN 7;PAS 5;Max Wounds 6|Common;Construction 9;Leadership 7;Perception 3;Signaling 7;|Special;Flight 1;Swarming 8;;;|Attacks;Assuréd Strike;Autothysis;Overwhelm;Rout;
 
 /h4 Carpenter Ant Empress
 
 Carpenter Ant Empress Stat Block
-/cols Core;SPE 3;STR 7;KEN 10;PAS 7;Max Wounds 7|Common;Construction 9;Leadership 7;Perception 4;Signaling 10;;|Special;Flight 3;Swarming 10;;;|Attacks;Assuréd Strike;Autothysis;Overwhelm;Rout;
+/cols Core;SPE 3;STR 7;KEN 10;PAS 7;Max Wounds 7|Common;Construction 9;Leadership 7;Perception 4;Signaling 10;|Special;Flight 3;Swarming 10;;;|Attacks;Assuréd Strike;Autothysis;Overwhelm;Rout;
 
 /h3 Fire Ants
 
@@ -1616,27 +1616,27 @@ Carpenter Ant Empress Stat Block
 /h4 Fire Ant Worker
 
 Fire Ant Worker Stat Block
-/cols Core;SPE 1;STR 3;KEN 4;PAS 3;Max Wounds 3|Common;Construction 4;Foraging 3;Signaling 3;;;|Special;Swarming 4;;;;|Advanced;Heat 3;;;;|Attacks;Burning Blaze;Plannéd Strike;Rout;Swarming Call;
+/cols Core;SPE 1;STR 3;KEN 4;PAS 3;Max Wounds 3|Common;Construction 4;Foraging 3;Signaling 3;;|Special;Swarming 4;;;;|Advanced;Heat 3;;;;|Attacks;Burning Blaze;Plannéd Strike;Rout;Swarming Call;
 
 /h4 Fire Ant Soldier
 
 Fire Ant Soldier Stat Block
-/cols Core;SPE 4;STR 5;KEN 1;PAS 4;Max Wounds 5|Common;Perception 3;Signaling 4;;;;|Special;Swarming 5;;;;|Advanced;Heat 4;;;;|Attacks;Burning Blaze;Hot-othysis;Mandible Crush;Rout;
+/cols Core;SPE 4;STR 5;KEN 1;PAS 4;Max Wounds 5|Common;Perception 3;Signaling 4;;;|Special;Swarming 5;;;;|Advanced;Heat 4;;;;|Attacks;Burning Blaze;Hot-othysis;Mandible Crush;Rout;
 
 /h4 Fire Ant Princess
 
 Fire Ant Princess Stat Block
-/cols Core;SPE 5;STR 3;KEN 6;PAS 6;Max Wounds 5|Common;Perception 3;Signaling 6;;;;|Special;Flight 5;Swarming 6;;;|Advanced;Heat 6;;;;|Attacks;Gust;Hit and Run;Hot-othysis;Overwhelm;
+/cols Core;SPE 5;STR 3;KEN 6;PAS 6;Max Wounds 5|Common;Perception 3;Signaling 6;;;|Special;Flight 5;Swarming 6;;;|Advanced;Heat 6;;;;|Attacks;Gust;Hit and Run;Hot-othysis;Overwhelm;
 
 /h4 Fire Ant Queen
 
 Fire Ant Queen Stat Block
-/cols Core;SPE 3;STR 5;KEN 7;PAS 7;Max Wounds 6|Common;Perception 3;Signaling 7;;;;|Special;Flight 1;Swarming 8;;;|Advanced;Heat 8;;;;|Attacks;Assuréd Strike;Hot-othysis;Overwhelm;Rout;
+/cols Core;SPE 3;STR 5;KEN 7;PAS 7;Max Wounds 6|Common;Perception 3;Signaling 7;;;|Special;Flight 1;Swarming 8;;;|Advanced;Heat 8;;;;|Attacks;Assuréd Strike;Hot-othysis;Overwhelm;Rout;
 
 /h4 Fire Ant Empress
 
 Fire Ant Empress Stat Block
-/cols Core;SPE 3;STR 5;KEN 7;PAS 10;Max Wounds 7|Common;Perception 3;Signaling 10;;;;|Special;Flight 3;Swarming 10;;;|Advanced;Heat 8;;;;|Attacks;Assuréd Strike;Hot-othysis;Overwhelm;Rout;
+/cols Core;SPE 3;STR 5;KEN 7;PAS 10;Max Wounds 7|Common;Perception 3;Signaling 10;;;|Special;Flight 3;Swarming 10;;;|Advanced;Heat 8;;;;|Attacks;Assuréd Strike;Hot-othysis;Overwhelm;Rout;
 
 /h3 Winter Ants
 
@@ -1645,27 +1645,27 @@ Fire Ant Empress Stat Block
 /h4 Winter Ant Worker
 
 Winter Ant Worker Stat Block
-/cols Core;SPE 1;STR 3;KEN 4;PAS 3;Max Wounds 3|Common;Construction 4;Foraging 3;Signaling 3;;;|Special;Swarming 4;;;;|Advanced;Chill 3;;;;|Attacks;Chilling Blow;Rout;Slicer;Swarming Call;
+/cols Core;SPE 1;STR 3;KEN 4;PAS 3;Max Wounds 3|Common;Construction 4;Foraging 3;Signaling 3;;|Special;Swarming 4;;;;|Advanced;Chill 3;;;;|Attacks;Chilling Blow;Rout;Slicer;Swarming Call;
 
 /h4 Winter Ant Soldier
 
 Winter Ant Soldier Stat Block
-/cols Core;SPE 4;STR 5;KEN 1;PAS 4;Max Wounds 5|Common;Perception 3;Signaling 3;;;;|Special;Swarming 5;;;;|Advanced;Chill 4;;;;|Attacks;Autothysis;Chilling Blow;Mandible Crush;Rout;
+/cols Core;SPE 4;STR 5;KEN 1;PAS 4;Max Wounds 5|Common;Perception 3;Signaling 3;;;|Special;Swarming 5;;;;|Advanced;Chill 4;;;;|Attacks;Autothysis;Chilling Blow;Mandible Crush;Rout;
 
 /h4 Winter Ant Princess
 
 Winter Ant Princess Stat Block
-/cols Core;SPE 3;STR 5;KEN 6;PAS 6;Max Wounds 5|Common;Perception 3;Signaling 6;;;;|Special;Flight 5;Swarming 6;;;|Advanced;Chill 6;;;;|Attacks;Chilling Blast;Gust;Hit and Run;Overwhelm;
+/cols Core;SPE 3;STR 5;KEN 6;PAS 6;Max Wounds 5|Common;Perception 3;Signaling 6;;;|Special;Flight 5;Swarming 6;;;|Advanced;Chill 6;;;;|Attacks;Chilling Blast;Gust;Hit and Run;Overwhelm;
 
 /h4 Winter Ant Queen
 
 Winter Ant Queen Stat Block
-/cols Core;SPE 3;STR 5;KEN 7;PAS 7;Max Wounds 6|Common;Perception 3;Signaling 7;;;;|Special;Flight 1;Swarming 8;;;|Advanced;Chill 8;;;;|Attacks;Assuréd Strike;Chilling Blast;Overwhelm;Rout;
+/cols Core;SPE 3;STR 5;KEN 7;PAS 7;Max Wounds 6|Common;Perception 3;Signaling 7;;;|Special;Flight 1;Swarming 8;;;|Advanced;Chill 8;;;;|Attacks;Assuréd Strike;Chilling Blast;Overwhelm;Rout;
 
 /h4 Winter Ant Empress
 
 Winter Ant Empress Stat Block
-/cols Core;SPE 3;STR 5;KEN 7;PAS 10;Max Wounds 7|Common;Perception 3;Signaling 10;;;;|Special;Flight 3;Swarming 10;;;|Advanced;Chill 10;;;;|Attacks;Assuréd Strike;Chilling Blast;Overwhelm;Rout;
+/cols Core;SPE 3;STR 5;KEN 7;PAS 10;Max Wounds 7|Common;Perception 3;Signaling 10;;;|Special;Flight 3;Swarming 10;;;|Advanced;Chill 10;;;;|Attacks;Assuréd Strike;Chilling Blast;Overwhelm;Rout;
 
 /h2 Bees
 
