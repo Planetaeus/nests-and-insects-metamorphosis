@@ -1901,7 +1901,8 @@ Titan of Titans Stat Block
 
 /h3 Termite Worker
 
-
+Termite Worker Stat Block
+/cols Core;SPE 2;STR 3;KEN 4;PAS 1;Max Wounds 3|Common;Construction 4;Foraging 3;;;|Special;Swarming 3;;;;|Attacks;Mandible Crush;Plannéd Strike;Swarming Call;;
 
 /h3 Termite Autothyte Soldiers
 
@@ -1909,11 +1910,13 @@ Titan of Titans Stat Block
 
 /h4 Termite Autothyte Minor
 
-
+Termite Autothyte Minor Stat Block
+/cols Core;SPE 3;STR 3;KEN 1;PAS 5;Max Wounds 3|Common;Leadership 4;Perception 3;;;|Special;Swarming 5;;;;|Attacks;Autothysis;Fury;Mandible Crush;Slicer;
 
 /h4 Termite Autothyte Major
 
-
+Termite Autothyte Major Stat Block
+/cols Core;SPE 4;STR 5;KEN 2;PAS 1;Max Wounds 3|Common;Perception 4;Signaling 4;;;|Special;Carapace 4;Swarming 5;;;|Attacks;Armor Bash;Autothysis;Mandible Crush;Slicer;
 
 /h3 Termite Nasutes
 
@@ -1921,11 +1924,13 @@ Titan of Titans Stat Block
 
 /h4 Termite Nasute Minor
 
-
+Termite Nasute Minor Stat Block
+/cols Core;SPE 4;STR 2;KEN 3;PAS 1;Max Wounds 3|Common;Perception 4;Signaling 3;;;|Special;Carapace 3;Swarming 3;;;|Advanced;Hydro 4;;;;|Attacks;Autothysis;Fontanellar Gun;Hit and Run;Plannéd Strike;
 
 /h4 Termite Nasute Major
 
-
+Termite Nasute Minor Stat Block
+/cols Core;SPE 5;STR 2;KEN 5;PAS 2;Max Wounds 4|Common;Perception 4;Signaling 3;;;|Special;Carapace 3;Swarming 5;;;|Advanced;Hydro 5;;;;|Attacks;Autothysis;Fontanellar Gun;Hit and Run;Plannéd Strike;
 
 /h3 Termite Alates
 
@@ -1933,19 +1938,23 @@ Titan of Titans Stat Block
 
 /h4 Termite Prince
 
-
+Termite Prince Stat Block
+/cols Core;SPE 6;STR 2;KEN 4;PAS 5;Max Wounds 4|Common;Leadership 4;Perception 3;;;|Special;Flight 5;Swarming 6;;;|Attacks;Autothysis;Fury;Gust;Hit and Run;
 
 /h4 Termite Princess
 
-
+Termite Princess Stat Block
+/cols Core;SPE 4;STR 2;KEN 6;PAS 5;Max Wounds 4|Common;Perception 3;Signaling 4;;;|Special;Flight 5;Swarming 6;;;|Attacks;Autothysis;Fury;Gust;Plannéd Strike;
 
 /h4 Termite King
 
-
+Termite King Stat Block
+/cols Core;SPE 7;STR 3;KEN 5;PAS 6;Max Wounds 5|Common;Leadership 7;Perception 3;;;|Special;Swarming 8;;;;|Attacks;Autothysis;Bolster;Slicer;Swarming Call;
 
 /h4 Termite Queen
 
-
+Termite Queen Stat Block
+/cols Core;SPE 3;STR 5;KEN 6;PAS 7;Max Wounds 5|Common;Perception 4;Signaling 7;;;|Special;Swarming 10;;;;|Attacks;Overwhelm;Plannéd Strike;Rout;Swarming Call;
 
 /h2 Wasps
 
