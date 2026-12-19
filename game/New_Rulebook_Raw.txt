@@ -1671,25 +1671,34 @@ Winter Ant Empress Stat Block
 
 
 
+/h3 Bee Drone
+
+Bee Drone Stat Block
+/cols Core;SPE 4;STR 2;KEN 3;PAS 1;Max Wounds 3|Common;Eusociology 4;Perception 3;;;|Special;Flight 3;;;;|Advanced;;;;;|Attacks;Flythrough;Plannéd Strike;Slicer;;
+
 /h3 Honey Bees
 
 
 
 /h4 Honey Bee Worker
 
-
+Honey Bee Worker Stat Block
+/cols Core;SPE 3;STR 2;KEN 5;PAS 1;Max Wounds 3|Common;Eusociology 4;Foraging 3;Construction 3;;|Special;Flight 3;Swarming 3;;;|Advanced;Honey 3;;;;|Attacks;Flythrough;Honey Gun;Plannéd Strike;Swarming Call;
 
 /h4 Honey Bee Soldier
 
-
+Honey Bee Soldier Stat Block
+/cols Core;SPE 3;STR 2;KEN 6;PAS 3;Max Wounds 5|Common;Eusociology 4;Leadership 3;Perception 3;;|Special;Flight 4;Swarming 4;;;|Advanced;Honey 5;;;;|Attacks;Flythrough;Honey Gun;Plannéd Strike;Swarming Call;
 
 /h4 Honey Bee Princess
 
-
+Honey Bee Princess Stat Block
+/cols Core;SPE 3;STR 2;KEN 7;PAS 6;Max Wounds 6|Common;Eusociology 4;Leadership 3;Perception 3;;|Special;Flight 5;Swarming 5;;;|Advanced;Honey 7;;;;|Attacks;Assuréd Strike;Gust;Honey Bomb;Swarming Call;
 
 /h4 Queen Beeavalon, Queen Above Queens
 
-
+Queen Beeavalon, Queen Above Queens Stat Block
+/cols Core;SPE 2;STR 4;KEN 10;PAS 7;Max Wounds 8|Common;Eusociology 4;Leadership 10;Perception 3;;|Special;Flight 3;Swarming 10;;;|Advanced;Honey 8;;;;|Attacks;Assuréd Strike;Bolster;Honey Vortex;Overwhelm;
 
 /h3 Bumble Bees
 
@@ -1697,19 +1706,23 @@ Winter Ant Empress Stat Block
 
 /h4 Bumble Worker
 
-
+Bumble Worker Stat Block
+/cols Core;SPE 2;STR 3;KEN 5;PAS 1;Max Wounds 5|Common;Construction 3;Eusociology 3;Healing 4;;|Special;Flight 3;;;;|Advanced;Plant 3;;;;|Attacks;Bumble Bash;Flythrough;Healing Honey;Plannéd Strike;
 
 /h4 Bumble Soldier
 
-
+Bumble Soldier Stat Block
+/cols Core;SPE 2;STR 5;KEN 6;PAS 1;Max Wounds 5|Common;Construction 3;Eusociology 3;Healing 5;;|Special;Flight 4;;;;|Advanced;Plant 4;;;;|Attacks;Bumble Bash;Flythrough;Healing Honey;Plannéd Strike;
 
 /h4 Bumble Princess
 
-
+Bumble Princess Stat Block
+/cols Core;SPE 2;STR 8;KEN 7;PAS 3;Max Wounds 7|Common;Eusociology 3;Healing 4;Signaling 3;;|Special;Flight 4;;;;|Advanced;Plant 5;;;;|Attacks;Assuréd Strike;Bumble Bump;Flythrough;Healing Honey;
 
 /h4 Queen Bumbelle, Bumble Queen
 
-
+Queen Bumbelle, Bumble Queen Stat Block
+/cols Core;SPE 2;STR 8;KEN 7;PAS 3;Max Wounds 8|Common;Eusociology 3;Healing 10;Signaling 3;;|Special;Flight 4;;;;|Advanced;Plant 7;;;;|Attacks;Assuréd Strike;Bumble Bump;Flythrough;Healing Honey;
 
 /h3 Fireglass Bees
 
@@ -1717,19 +1730,23 @@ Winter Ant Empress Stat Block
 
 /h4 Fireglass Worker
 
-
+Fireglass Worker Stat Block
+/cols Core;SPE 3;STR 1;KEN 5;PAS 3;Max Wounds 4|Common;Construction 4;Eusociology 3;Foraging 3;;|Special;Flight 3;;;;|Advanced;Heat 3;;;;|Attacks;Burning Blaze;Flythrough;Passion;Plannéd Strike;
 
 /h4 Fireglass Soldier
 
-
+Fireglass Soldier Stat Block
+/cols Core;SPE 3;STR 1;KEN 6;PAS 5;Max Wounds 4|Common;Construction 4;Eusociology 3;Perception 3;;|Special;Flight 3;;;;|Advanced;Heat 5;;;;|Attacks;Burning Blaze;Flythrough;Fury;Plannéd Strike;
 
 /h4 Fireglass Princess
 
-
+Fireglass Princess Stat Block
+/cols Core;SPE 5;STR 2;KEN 8;PAS 6;Max Wounds 6|Common;Construction 4;Eusociology 3;Perception 3;;|Special;Flight 4;;;;|Advanced;Heat 5;;;;|Attacks;Assuréd Strike;Burning Blaze;Flythrough;Fury;
 
 /h4 Queen Firalice, Fireglass Queen
 
-
+Queen Firalice, Fireglass Queen Stat Block
+/cols Core;SPE 5;STR 2;KEN 8;PAS 8;Max Wounds 8|Common;Construction 4;Eusociology 3;Perception 3;;|Special;Flight 4;;;;|Advanced;Heat 10;;;;|Attacks;Assuréd Strike;Burning Blaze;Flythrough;Fury;
 
 /h3 Stormshore Bees
 
@@ -1737,19 +1754,23 @@ Winter Ant Empress Stat Block
 
 /h4 Stormshore Worker
 
-
+Stormshore Worker Stat Block
+/cols Core;SPE 5;STR 1;KEN 3;PAS 2;Max Wounds 4|Common;Eusociology 3;Foraging 3;Signaling 4;;|Special;Flight 5;;;;|Advanced;Static 3;;;;|Attacks;Gust;Hit and Run;Plannéd Strike;Polar Discharge;
 
 /h4 Stormshore Soldier
 
-
+Stormshore Soldier Stat Block
+/cols Core;SPE 6;STR 1;KEN 4;PAS 2;Max Wounds 4|Common;Eusociology 3;Perception 3;Signaling 4;;|Special;Flight 6;;;;|Advanced;Static 5;;;;|Attacks;Gust;Hit and Run;Plannéd Strike;Polar Discharge;
 
 /h4 Stormshore Princess
 
-
+Stormshore Princess Stat Block
+/cols Core;SPE 6;STR 1;KEN 6;PAS 3;Max Wounds 4|Common;Eusociology 3;Perception 4;Signaling 6;;|Special;Flight 8;;;;|Advanced;Static 6;;;;|Attacks;Gust;Hit and Run;Plannéd Strike;Polar Discharge;
 
 /h4 Queen Thundara, Stormshore Queen
 
-
+Queen Thundara, Stormshore Queen Stat Block
+/cols Core;SPE 6;STR 2;KEN 6;PAS 3;Max Wounds 7|Common;Eusociology 3;Perception 4;Signaling 6;;|Special;Flight 8;;;;|Advanced;Static 10;;;;|Attacks;Gust;Hit and Run;Line of Lightning;Plannéd Strike;
 
 /h2 Beetles (TBD)
 
